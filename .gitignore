@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# build / misc
+build/
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+
+# env files
+.env*
+!.env.example
+
+# playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# tooling state
+.omc/
+.vitest/
